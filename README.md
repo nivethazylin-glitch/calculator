@@ -334,7 +334,7 @@ document.addEventListener("keydown", function(event) {
 
 
 ## OUTPUT
-![alt text](image.png)
+![alt text](<Screenshot 2026-12-04 134303.png>)
 
 
 ## RESULT
